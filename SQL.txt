@@ -1,0 +1,4 @@
+
+C# SQLite tutorial shows how to program SQLite databases in C#.
+
+https://torrens-curriculum-library.notion.site/Module-9-SQLite-9c5772757d384e73a554527a9aac3246
